@@ -1,24 +1,24 @@
 # LocomotiveCMS Common
 
-[![Gem Version](https://badge.fury.io/rb/locomotivecms_common.svg)](http://badge.fury.io/rb/locomotivecms_common) [![Code Climate](https://codeclimate.com/github/locomotivecms/common/badges/gpa.svg)](https://codeclimate.com/github/locomotivecms/common) [![Dependency Status](https://gemnasium.com/locomotivecms/common.svg)](https://gemnasium.com/locomotivecms/common) [![Build Status](https://travis-ci.org/locomotivecms/common.svg?branch=master)](https://travis-ci.org/locomotivecms/common) [![Coverage Status](https://coveralls.io/repos/locomotivecms/common/badge.svg)](https://coveralls.io/r/locomotivecms/common)
+[![CI](https://github.com/dahogenelst/common/actions/workflows/ci.yml/badge.svg)](https://github.com/dahogenelst/common/actions/workflows/ci.yml)
+
+> **Modernized fork** of [locomotivecms/common](https://github.com/locomotivecms/common), one of the LocomotiveCMS gems
+> kept up to date under [dahogenelst](https://github.com/dahogenelst): Ruby 3.3+ (tested on 3.3 and 4.0).
+> **Alpha** (1.0.0.alpha1): in development, not used in production yet. Not published on rubygems.org: use it from GitHub.
 
 # Description
 
-Common librairies for locomotive CMS Project
+The shared libraries (logger, notifier, core extensions) of the LocomotiveCMS gems: [Steam](https://github.com/dahogenelst/steam), [Wagon](https://github.com/dahogenelst/wagon) and the [Engine](https://github.com/dahogenelst/engine).
 
 ## Installation
 
 Add this line to your application's Gemfile:
 
-    gem 'locomotivecms_common'
+    gem 'locomotivecms_common', github: 'dahogenelst/common', branch: 'master'
 
 And then execute:
 
     $ bundle
-
-Or install it yourself as:
-
-    $ gem install locomotivecms_common
 
 ## Configuration
 
@@ -26,14 +26,11 @@ Or install it yourself as:
       config.notifier = Locomotive::Common::Logger.setup(File.join(File.expand_path(File.dirname(__FILE__)), 'log', 'locomotivecms.log'))
     end
 
-## Usage
-
-TODO: Write usage instructions here
-
 ## Contributing
 
-1. Fork it ( http://github.com/<my-github-username>/locomotivecms_common/fork )
+1. Fork it ( https://github.com/dahogenelst/common/fork )
 2. Create your feature branch (`git checkout -b my-new-feature`)
-3. Commit your changes (`git commit -am 'Add some feature'`)
-4. Push to the branch (`git push origin my-new-feature`)
-5. Create new Pull Request
+3. Run the specs (`bundle exec rspec`)
+4. Commit your changes (`git commit -am 'Add some feature'`)
+5. Push to the branch (`git push origin my-new-feature`)
+6. Create new Pull Request
