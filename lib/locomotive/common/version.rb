@@ -2,6 +2,6 @@
 
 module Locomotive
   module Common
-    VERSION = '0.6.0.alpha1'
+    VERSION = '1.0.0.alpha1'
   end
 end

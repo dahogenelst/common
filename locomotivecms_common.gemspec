@@ -9,8 +9,7 @@ Gem::Specification.new do |spec|
   spec.email         = ['didier@nocoffee.fr', 'arnaud@sellenet.fr', 'joel.azemar@gmail.com']
   spec.description   = 'The LocomotiveCMS Common is a shared libraries package'
   spec.summary       = 'The LocomotiveCMS Common is a shared libraries package for all LocomotiveCMS dependencies'
-  spec.homepage      = 'http://www.locomotivecms.com'
-  spec.homepage      = 'https://github.com/locomotivecms/common'
+  spec.homepage      = 'https://github.com/dahogenelst/common'
   spec.license       = 'MIT'
 
   spec.files         = `git ls-files`.split($INPUT_RECORD_SEPARATOR)
