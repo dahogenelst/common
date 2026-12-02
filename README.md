@@ -14,7 +14,7 @@ The shared libraries (logger, notifier, core extensions) of the LocomotiveCMS ge
 
 Add this line to your application's Gemfile:
 
-    gem 'locomotivecms_common', github: 'dahogenelst/common', branch: 'master'
+    gem 'locomotivecms_common', github: 'dahogenelst/common', tag: 'v1.0.0.alpha1'
 
 And then execute:
 
